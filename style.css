@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  background: #111827;
+}
+
+.hero {
+  background: linear-gradient(rgba(17, 24, 39, 0.88), rgba(17, 24, 39, 0.88)),
+              url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.section-padding {
+  padding: 90px 0;
+}
+
+.card {
+  border: none;
+  border-radius: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12) !important;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  height: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #f59e0b;
+}
+
+.project-card h5 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.project-card span {
+  display: inline-block;
+  margin-top: 10px;
+  color: #92400e;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.timeline {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline-item {
+  border-left: 4px solid #f59e0b;
+  padding-left: 24px;
+  margin-bottom: 35px;
+}
+
+.timeline-item h5 {
+  font-weight: 700;
+}
+
+.cta {
+  background: #111827;
+  color: white;
+  padding: 80px 0;
+}
+
+.footer {
+  background: #0b1120;
+  color: #d1d5db;
+  padding: 35px 0;
+}
+
+.footer a {
+  color: #fbbf24;
+  text-decoration: none;
+}
+
+.btn-warning {
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 0.95rem;
+  padding: 10px 14px;
+}
